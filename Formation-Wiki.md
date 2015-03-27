@@ -1,0 +1,11 @@
+# Formation
+
+[![Build Status](https://travis-ci.org/mattem/Formation.svg?branch=master)](https://travis-ci.org/mattem/Formation)
+
+#### What is Formation?
+Formation is a Spring Boot starter that helps build dynamic forms for your web front end. It will find and analyse your projects Pojo, or any object you point it to, and provide a form description that can be passed to Formations front end processing. 
+
+#### Sounds good, but I bet I have to annotate everything...
+No, not necessarily. Formation tries to make good assumptions about how to generate your form, based on what it's found in the Pojo, however, for finer grained control there are annotations that can be added at class and method level. 
+
+## Getting Starting with Formation
