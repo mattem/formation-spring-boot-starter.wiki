@@ -7,5 +7,3 @@ Formation is a Spring Boot starter that helps build dynamic forms for your web f
 
 #### Sounds good, but I bet I have to annotate everything...
 No, not necessarily. Formation tries to make good assumptions about how to generate your form, based on what it's found in the Pojo, however, for finer grained control there are annotations that can be added at class and method level. 
-
-## Getting Starting with Formation
