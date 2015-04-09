@@ -1,5 +1,3 @@
-## Creating a form
-
 Once Formation is enabled in your application then forms are easily created. The easiest (and default) way to create a form from an object is to add the following annotation to the class.
 
 ```java
