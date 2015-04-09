@@ -1,5 +1,3 @@
-# Formation
-
 [![Build Status](https://travis-ci.org/mattem/formation-spring-boot-starter.svg?branch=master)](https://travis-ci.org/mattem/formation-spring-boot-starter)
 
 #### What is Formation?
