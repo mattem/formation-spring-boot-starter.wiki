@@ -1,5 +1,3 @@
-# Formation
-
 **Enabling Formation in Spring Boot web applications**
 
 To enable Formation in your Spring Boot project, add the following annotation to your configuration class:
