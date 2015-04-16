@@ -5,3 +5,13 @@ Formation is a Spring Boot starter that helps build dynamic forms for your web f
 
 #### Sounds good, but I bet I have to annotate everything...
 No, not necessarily. Formation tries to make good assumptions about how to generate your form, based on what it's found in the Pojo, however, for finer grained control there are annotations that can be added at class and method level. 
+
+
+#### Todo
+Items that require work, in both spring-boot-starter-formation and ngFormation
+- [ ] ngFormation / Formation: Support for 'Object' and ? (T extends)
+- [ ] ngFormation: Populate form from object
+- [ ] ngFormation: Tidy up labels of form 
+- [ ] ngFormation / Formation: Custom labels
+- [ ] Formation: Supporting more field customisers. 
+- [ ] ngFormation / Formation: Autocomplete inputs (customising field)  
