@@ -9,9 +9,11 @@ No, not necessarily. Formation tries to make good assumptions about how to gener
 
 #### Todo
 Items that require work, in both spring-boot-starter-formation and ngFormation
-- [ ] ngFormation / Formation: Support for 'Object' and ? (T extends)
+- [x] ngFormation / Formation: Support for 'Object'
+- [ ] ngFormation / Formation: Refine Object support (allow extends)
 - [ ] ngFormation: Populate form from object
 - [ ] ngFormation: Tidy up labels of form 
 - [ ] ngFormation / Formation: Custom labels
 - [ ] Formation: Supporting more field customisers. 
 - [ ] ngFormation / Formation: Autocomplete inputs (customising field)  
+- [ ] ngFormation / Formation: Validation
