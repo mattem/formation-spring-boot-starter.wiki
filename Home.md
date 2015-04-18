@@ -9,7 +9,7 @@ No, not necessarily. Formation tries to make good assumptions about how to gener
 
 #### Todo
 Items that require work, in both spring-boot-starter-formation and ngFormation
-- [x] ngFormation / Formation: Support for 'Object'
+- [x] ~~ngFormation / Formation: Support for 'Object'~~
 - [ ] ngFormation / Formation: Refine Object support (allow extends)
 - [ ] ngFormation: Populate form from object
 - [ ] ngFormation: Tidy up labels of form 
